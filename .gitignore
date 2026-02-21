@@ -1,0 +1,9 @@
+# Ignore Kubernetes runtime files
+*.log
+node_modules/
+.env
+*.swp
+*.tmp
+
+# Mac/Linux junk
+.DS_Store

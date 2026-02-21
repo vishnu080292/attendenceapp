@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Attendance Management</h1>
+
+    <h2>Add Employee</h2>
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <button onclick="addEmployee()">Add</button>
+
+    <h2>Mark Attendance</h2>
+    <select id="employeeSelect"></select>
+    <select id="status">
+        <option>Present</option>
+        <option>Absent</option>
+    </select>
+    <input type="date" id="date">
+    <button onclick="markAttendance()">Mark</button>
+
+    <h2>Records</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Status</th>
+                <th>Date</th>
+                <th>Delete</th>
+            </tr>
+        </thead>
+        <tbody id="records"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
